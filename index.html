@@ -1,0 +1,28 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Excel成績集計システム</title>
+  <style>
+    body { font-family: sans-serif; max-width: 600px; margin: 60px auto; background: #f5f5f5; }
+    h1 { color: #333; }
+    .card { background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    input[type=file] { margin: 15px 0; }
+    button { padding: 10px 24px; background: #4CAF50; color: #fff; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; }
+    button:hover { background: #45a049; }
+    .note { color: #888; font-size: 13px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>📊 Excel成績自動集計システム</h1>
+    <p>Excelファイルをアップロードすると、合計・平均・順位を自動計算します。</p>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+      <input type="file" name="excel" accept=".xlsx" required>
+      <br><br>
+      <button type="submit">集計する</button>
+    </form>
+    <p class="note">※Excelの形式：A列=名前、B列=国語、C列=数学、D列=英語、1行目=ヘッダー</p>
+  </div>
+</body>
+</html>
